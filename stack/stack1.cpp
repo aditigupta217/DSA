@@ -12,6 +12,7 @@ class Stack {
         arr = new int[n];
         top = -1;
 
+        
     }
 
 
