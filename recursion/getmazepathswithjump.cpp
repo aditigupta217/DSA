@@ -30,6 +30,7 @@ vector<string> getmaze(int sr,int sc,int dr,int dc) {
         for(string dpath : dpaths){
             paths.push_back("d" + to_string(d) + dpath);
         }
+        
     }
 
     return paths;

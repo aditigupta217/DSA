@@ -12,7 +12,6 @@ class Circle : public Shape{
         cout << "im a circle";
 
     }
-
 };
 
 int main(){
